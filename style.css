@@ -1,0 +1,72 @@
+/* --- A4 PRINT CONFIG --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #f0f0f0; color: #333; font-family: 'Inter', sans-serif; -webkit-print-color-adjust: exact; }
+
+.a4-page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20mm;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* --- HEADER --- */
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 3px solid #1a1a1a;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.header-text h1 { font-size: 32pt; font-weight: 800; letter-spacing: -1px; }
+.tagline { font-size: 11pt; color: #555; font-weight: 600; margin-top: 5px; text-transform: uppercase; }
+
+.header-contact { text-align: right; font-size: 9pt; line-height: 1.6; }
+.header-contact a { text-decoration: none; color: #0077b5; font-weight: 600; }
+.header-contact i { width: 15px; margin-right: 5px; color: #1a1a1a; }
+
+/* --- BODY LAYOUT --- */
+.cv-body { display: flex; gap: 40px; }
+.side-bar { flex: 1; border-right: 1px solid #eee; padding-right: 20px; }
+.main-content { flex: 2.5; position: relative; }
+
+/* --- SECTIONS --- */
+h3 { font-size: 10pt; color: #1a1a1a; border-bottom: 1.5px solid #1a1a1a; margin-bottom: 15px; padding-bottom: 5px; letter-spacing: 1px; }
+.section-title { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; background: #fff; position: relative; z-index: 1; }
+.section-title i { background: #1a1a1a; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 10pt; }
+.section-title h2 { font-size: 11pt; letter-spacing: 1px; }
+
+/* --- LEFT COLUMN STYLES --- */
+.side-section { margin-bottom: 30px; }
+.skill-group p { font-size: 9pt; margin-bottom: 8px; line-height: 1.4; }
+.edu-item { margin-bottom: 15px; font-size: 9.5pt; }
+.inst { font-weight: 700; }
+.loc { color: #666; font-size: 8.5pt; }
+.simple-list { list-style: none; font-size: 9.5pt; }
+.simple-list li { margin-bottom: 8px; }
+
+/* --- MAIN CONTENT STYLES --- */
+.main-section { margin-bottom: 35px; }
+.summary-text { font-size: 10pt; line-height: 1.6; color: #444; }
+
+.project-entry { margin-bottom: 20px; padding-left: 38px; }
+.proj-header { display: flex; justify-content: space-between; align-items: center; font-size: 11pt; }
+.badge { background: #d4af37; color: #fff; font-size: 7.5pt; padding: 2px 8px; border-radius: 4px; font-weight: 700; }
+.proj-link { font-size: 9pt; margin: 4px 0; }
+.proj-link a { color: #0077b5; text-decoration: none; font-weight: 600; }
+.proj-desc { font-size: 9.5pt; color: #555; }
+
+.linkedin-cta { margin-top: 15px; margin-left: 38px; padding: 10px; background: #f4f8fb; border-left: 3px solid #0077b5; font-size: 9pt; }
+
+.timeline-list { list-style: none; padding-left: 38px; }
+.timeline-list li { font-size: 10pt; margin-bottom: 10px; position: relative; }
+.timeline-list li::before { content: "•"; color: #0077b5; font-weight: bold; display: inline-block; width: 15px; margin-left: -15px; }
+
+/* Print optimization */
+@media print {
+    body { background: white; }
+    .a4-page { margin: 0; box-shadow: none; width: 100%; }
+}
